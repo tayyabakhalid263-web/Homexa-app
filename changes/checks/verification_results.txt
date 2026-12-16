@@ -1,0 +1,5 @@
+PASS: 68 XML documents parsed; app resource references resolved.
+PASS: fresh v2 schema and provider seeding ; duplicate email/token, foreign key, status/price checks and user-scoped lookup
+PASS: v1 -> v2 migration preserves existing user/booking data ; duplicate email/token, foreign key, status/price checks and user-scoped lookup
+Host-side checks completed. Android build and runtime require Android Studio/SDK.
+PASS: Java syntax parsed for 27 files (not Android type/link check).

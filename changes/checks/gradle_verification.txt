@@ -1,0 +1,21 @@
+Gradle wrapper validation:
+Official Gradle 8.2.1 wrapper SHA-256: verified
+a8451eeda314d0568b5340498b36edf147a8f0d692c5ff58082d477abe9146e4  gradle/wrapper/gradle-wrapper.jar
+Official Gradle distribution ZIP SHA-256: verified
+03ec176d388f2aa99defcadc3ac6adf8dd2bce5145a129659537c0874dea5ad1
+
+------------------------------------------------------------
+Gradle 8.2.1
+------------------------------------------------------------
+
+Build time:   2023-07-10 12:12:35 UTC
+Revision:     a38ec64d3c4612da9083cc506a1ccb212afeecaa
+
+Kotlin:       1.8.20
+Groovy:       3.0.17
+Ant:          Apache Ant(TM) version 1.10.13 compiled on January 4 2023
+JVM:          17.0.21.1 (Amazon.com Inc. 17.0.21.1+2-LTS)
+OS:           Linux 6.18.64 amd64
+
+assembleDebug: attempted; blocked at AGP dependency resolution by unavailable repository network access.
+APK generation not verified.

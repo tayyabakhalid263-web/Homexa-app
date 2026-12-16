@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Booking messages (new file, so the existing strings.xml stays unchanged) -->
+    <string name="booking_error_address_required">Please enter your address</string>
+    <string name="booking_error_address_short">Please enter a complete address (at least 10 characters)</string>
+    <string name="booking_error_note_long">Notes can be at most 300 characters</string>
+    <string name="booking_error_service_missing">Service or provider is missing. Please go back and choose again.</string>
+    <string name="booking_error_price">Could not read the price. Please go back and try again.</string>
+    <string name="booking_error_generic">Something went wrong. Your booking was not saved. Please try again.</string>
+    <string name="booking_saved_toast">Booking #%1$d saved</string>
+</resources>

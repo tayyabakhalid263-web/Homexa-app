@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- My Bookings messages (new file, so the existing strings.xml stays unchanged) -->
+    <string name="mybookings_empty_all">You have no bookings yet. Book a service and it will appear here.</string>
+    <string name="mybookings_empty_upcoming">You have no upcoming bookings.</string>
+    <string name="mybookings_empty_previous">You have no previous bookings.</string>
+    <string name="mybookings_load_error">Could not load your bookings. Please try again.</string>
+    <string name="mybookings_datetime">%1$s · %2$s</string>
+    <string name="mybookings_payment">Payment: %1$s</string>
+    <string name="mybookings_price">PKR %1$s</string>
+</resources>
